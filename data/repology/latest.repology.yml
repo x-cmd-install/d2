@@ -1,23 +1,39 @@
-- repo: aur
-  srcname: d2-git
-  binname: d2-git
-  visiblename: d2-git
-  version: 0.5.1.r147.gce9383577
-  origversion: 0.5.1.r147.gce9383577-1
-  status: rolling
-  summary: A modern diagram scripting language that turns text to diagrams
-  maintainers:
-    - chocobo1@aur
-  licenses:
-    - MPL2
-- repo: chocolatey
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: d2
   binname: d2
-  visiblename: D2 Declarative Diagramming
-  version: 0.9.0
+  visiblename: d2
+  version: 0.10.0
+  origversion: 0.10.0-1
+  status: newest
+  summary: A modern diagram scripting language that turns text to diagrams
+  licenses:
+    - MPL-2.0
+- repo: nix_stable_24_05
+  srcname: d2
+  visiblename: d2
+  version: 0.6.5
   origversion: null
   status: outdated
-  summary: A modern diagram scripting language that turns text to diagrams.
-- repo: manjaro_unstable
+  summary: A modern diagram scripting language that turns text to diagrams
+  maintainers:
+    - 7rat13@gmail.com
+    - supra4keanu@hotmail.com
+  licenses:
+    - MPL-2.0
+- repo: nix_stable_24_11
+  srcname: d2
+  visiblename: d2
+  version: 0.6.8
+  origversion: null
+  status: outdated
+  summary: Modern diagram scripting language that turns text to diagrams
+  maintainers:
+    - 7rat13@gmail.com
+    - supra4keanu@hotmail.com
+  licenses:
+    - MPL-2.0
+- repo: manjaro_stable
   subrepo: extra
   srcname: d2
   binname: d2
@@ -33,20 +49,9 @@
   srcname: d2
   binname: d2
   visiblename: d2
-  version: 0.9.0
-  origversion: 0.9.0-1
-  status: outdated
-  summary: A modern diagram scripting language that turns text to diagrams
-  licenses:
-    - MPL-2.0
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: d2
-  binname: d2
-  visiblename: d2
-  version: 0.9.0
-  origversion: 0.9.0-1
-  status: outdated
+  version: 0.10.0
+  origversion: 0.10.0-1
+  status: newest
   summary: A modern diagram scripting language that turns text to diagrams
   licenses:
     - MPL-2.0
@@ -89,6 +94,25 @@
     - necklace@aur
   licenses:
     - MPL2
+- repo: aur
+  srcname: d2-git
+  binname: d2-git
+  visiblename: d2-git
+  version: 0.5.1.r147.gce9383577
+  origversion: 0.5.1.r147.gce9383577-1
+  status: rolling
+  summary: A modern diagram scripting language that turns text to diagrams
+  maintainers:
+    - chocobo1@aur
+  licenses:
+    - MPL2
+- repo: chocolatey
+  binname: d2
+  visiblename: D2 Declarative Diagramming
+  version: 0.9.0
+  origversion: null
+  status: outdated
+  summary: A modern diagram scripting language that turns text to diagrams.
 - repo: fedora_43
   subrepo: release
   srcname: d2
@@ -194,30 +218,6 @@
     - MPL-2
   categories:
     - graphics
-- repo: nix_stable_24_05
-  srcname: d2
-  visiblename: d2
-  version: 0.6.5
-  origversion: null
-  status: outdated
-  summary: A modern diagram scripting language that turns text to diagrams
-  maintainers:
-    - 7rat13@gmail.com
-    - supra4keanu@hotmail.com
-  licenses:
-    - MPL-2.0
-- repo: nix_stable_24_11
-  srcname: d2
-  visiblename: d2
-  version: 0.6.8
-  origversion: null
-  status: outdated
-  summary: Modern diagram scripting language that turns text to diagrams
-  maintainers:
-    - 7rat13@gmail.com
-    - supra4keanu@hotmail.com
-  licenses:
-    - MPL-2.0
 - repo: nix_stable_25_05
   srcname: d2
   visiblename: d2
