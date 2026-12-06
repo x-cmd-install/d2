@@ -14,15 +14,15 @@ x install d2
 
 ## Code insight
 
-Total: **1,364,688** lines of code across **3077** files in the top 5 languages.
+Total: **1,381,040** lines of code across **3094** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 904,610 | 0 | 0 | 1126 |
-| Go | 446,758 | 25,765 | 32,837 | 1870 |
+| Json | 907,342 | 0 | 0 | 1126 |
+| Go | 460,343 | 26,216 | 33,655 | 1887 |
 | JavaScript | 4,252 | 71 | 273 | 24 |
-| Sh | 3,970 | 366 | 450 | 39 |
-| Python | 2,014 | 43 | 293 | 18 |
+| Sh | 3,970 | 373 | 450 | 39 |
+| Python | 2,037 | 44 | 294 | 18 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **1,364,688** lines of code across **3077** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.10.1` (2026-11-30)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-06
 - **Assets in release**: 15
 
 ## Popularity
 
-- **Stars**: 26,027 · **Forks**: 797 · **Open issues**: 1,426 · **Contributors**: 81
+- **Stars**: 26,050 · **Forks**: 799 · **Open issues**: 1,426 · **Contributors**: 81
 
 ## Totals (cumulative)
 
-- **Releases**: 38 · **Merged PRs**: 1411 · **Open PRs**: 7 · **Closed issues**: 1145 · **Open issues**: 281 · **Commits**: 6522
+- **Releases**: 38 · **Merged PRs**: 1420 · **Open PRs**: 9 · **Closed issues**: 1145 · **Open issues**: 281 · **Commits**: 6553
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 2 | 229 | 5 | 8 | 8 | 742 |
-| last60d | 2026-10-06 | 2 | 233 | 5 | 12 | 11 | 752 |
-| 90d | 2026-09-06 | 3 | 284 | 5 | 18 | 13 | 842 |
-| last180d | 2026-06-08 | 4 | 355 | 6 | 34 | 19 | 949 |
-| 360d | 2025-12-10 | 4 | 357 | 6 | 60 | 30 | 950 |
-| last720d | 2024-12-15 | 7 | 541 | 6 | 214 | 84 | 2212 |
+| 30d | 2026-11-06 | 2 | 238 | 7 | 8 | 8 | 0 |
+| last60d | 2026-10-07 | 2 | 242 | 7 | 12 | 11 | 0 |
+| 90d | 2026-09-07 | 3 | 280 | 7 | 18 | 13 | 0 |
+| last180d | 2026-06-09 | 4 | 364 | 8 | 34 | 19 | 0 |
+| 360d | 2025-12-11 | 4 | 366 | 8 | 60 | 29 | 0 |
+| last720d | 2024-12-16 | 7 | 549 | 8 | 213 | 84 | 2235 |
 
 ## Release assets
 
@@ -75,19 +75,6 @@ Total: **1,364,688** lines of code across **3077** files in the top 5 languages.
 | [d2_0.10.1_arm64.deb](https://github.com/d2lang/d2/releases/download/v0.10.1/d2_0.10.1_arm64.deb) | 12.5 MiB | `runtime/deb/arm64` |
 | [SHA256SUMS](https://github.com/d2lang/d2/releases/download/v0.10.1/SHA256SUMS) | 580 B | `other` |
 
-## Distribution status
-
-Reported by **28** distros on [repology.org](https://repology.org/project/d2). **7** are ✅ on the latest upstream release, **19** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.10.1` | ✅ latest |
-| Homebrew | `0.10.1` | ✅ latest |
-| Fedora rawhide | `0.9.0` | ⚠️ outdated |
-| Nix unstable | `0.9.0` | ⚠️ outdated |
-| Void | `0.7.1` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.9.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for d2 lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `d2` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -97,4 +84,4 @@ Install metadata for d2 lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:11:51Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:36:31Z._
