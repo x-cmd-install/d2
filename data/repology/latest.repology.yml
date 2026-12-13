@@ -19,8 +19,8 @@
   srcname: d2
   binname: d2
   visiblename: d2
-  version: 0.10.1
-  origversion: 0.10.1-1
+  version: 0.11.0
+  origversion: 0.11.0-1
   status: newest
   summary: A modern diagram scripting language that turns text to diagrams
   licenses:
@@ -52,7 +52,7 @@
 - repo: chocolatey
   binname: d2
   visiblename: D2 Declarative Diagramming
-  version: 0.10.0
+  version: 0.10.1
   origversion: null
   status: outdated
   summary: A modern diagram scripting language that turns text to diagrams.
@@ -124,7 +124,7 @@
   srcname: graphics/d2
   binname: d2
   visiblename: graphics/d2
-  version: 0.10.1
+  version: 0.11.0
   origversion: null
   status: newest
   summary: Modern text-to-diagram language
@@ -135,7 +135,7 @@
 - repo: homebrew
   srcname: d2
   visiblename: d2
-  version: 0.10.1
+  version: 0.11.0
   origversion: null
   status: newest
   summary: Modern diagram scripting language that turns text to diagrams
@@ -152,7 +152,7 @@
   visiblename: d2
   version: 0.10.1
   origversion: null
-  status: newest
+  status: outdated
   summary: D2 is a modern diagram scripting language that turns text to diagrams.
   maintainers:
     - herbygillot@github
@@ -179,7 +179,7 @@
   visiblename: d2
   version: 0.10.1
   origversion: 0.10.1-1
-  status: newest
+  status: outdated
   summary: A modern diagram scripting language that turns text to diagrams
   licenses:
     - MPL-2.0
@@ -188,8 +188,8 @@
   srcname: d2
   binname: d2
   visiblename: d2
-  version: 0.10.1
-  origversion: 0.10.1-1
+  version: 0.11.0
+  origversion: 0.11.0-1
   status: newest
   summary: A modern diagram scripting language that turns text to diagrams
   licenses:
@@ -307,7 +307,7 @@
   subrepo: main
   binname: d2
   visiblename: d2
-  version: 0.10.1
+  version: 0.11.0
   origversion: null
   status: newest
   licenses:
@@ -315,9 +315,9 @@
 - repo: t2
   srcname: d2
   visiblename: d2
-  version: 0.9.0
+  version: 0.11.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Modern diagram scripting language that turns text to diagrams
   maintainers:
     - rene@exactco.de
