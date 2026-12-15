@@ -1,3 +1,10 @@
+- repo: chocolatey
+  binname: d2
+  visiblename: D2 Declarative Diagramming
+  version: 0.11.0
+  origversion: null
+  status: newest
+  summary: A modern diagram scripting language that turns text to diagrams.
 - repo: altsisyphus
   srcname: d2
   binnames:
@@ -49,13 +56,6 @@
     - chocobo1@aur
   licenses:
     - MPL2
-- repo: chocolatey
-  binname: d2
-  visiblename: D2 Declarative Diagramming
-  version: 0.10.1
-  origversion: null
-  status: outdated
-  summary: A modern diagram scripting language that turns text to diagrams.
 - repo: fedora_43
   subrepo: release
   srcname: d2
@@ -150,9 +150,9 @@
   srcname: graphics/d2
   binname: d2
   visiblename: d2
-  version: 0.10.1
+  version: 0.11.0
   origversion: null
-  status: outdated
+  status: newest
   summary: D2 is a modern diagram scripting language that turns text to diagrams.
   maintainers:
     - herbygillot@github
