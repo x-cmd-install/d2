@@ -14,14 +14,14 @@ x install d2
 
 ## Code insight
 
-Total: **1,508,442** lines of code across **3659** files in the top 5 languages.
+Total: **1,516,175** lines of code across **3679** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 904,218 | 0 | 0 | 1126 |
-| Go | 590,124 | 34,544 | 41,063 | 2446 |
+| Go | 597,857 | 35,288 | 41,330 | 2466 |
 | JavaScript | 4,798 | 74 | 296 | 29 |
-| Sh | 3,976 | 572 | 450 | 39 |
+| Sh | 3,976 | 610 | 450 | 39 |
 | Python | 2,115 | 51 | 306 | 19 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **1,508,442** lines of code across **3659** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.11.0` (2026-12-09)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-18
 - **Assets in release**: 15
 
 ## Popularity
 
-- **Stars**: 26,235 · **Forks**: 817 · **Open issues**: 1,436 · **Contributors**: 81
+- **Stars**: 26,249 · **Forks**: 817 · **Open issues**: 1,436 · **Contributors**: 81
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 1622 · **Open PRs**: 20 · **Closed issues**: 1164 · **Open issues**: 272 · **Commits**: 7440
+- **Releases**: 39 · **Merged PRs**: 1652 · **Open PRs**: 21 · **Closed issues**: 1164 · **Open issues**: 272 · **Commits**: 7505
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 3 | 439 | 18 | 13 | 11 | 1347 |
-| last60d | 2026-10-18 | 3 | 443 | 18 | 16 | 15 | 1425 |
-| 90d | 2026-09-18 | 3 | 446 | 18 | 23 | 15 | 1431 |
-| last180d | 2026-06-20 | 5 | 566 | 19 | 38 | 23 | 1626 |
-| 360d | 2025-12-22 | 5 | 568 | 19 | 65 | 33 | 1627 |
-| last720d | 2024-12-27 | 8 | 749 | 19 | 221 | 82 | 3115 |
+| 30d | 2026-11-18 | 3 | 468 | 19 | 13 | 11 | 1382 |
+| last60d | 2026-10-19 | 3 | 473 | 19 | 16 | 15 | 1460 |
+| 90d | 2026-09-19 | 3 | 476 | 19 | 23 | 15 | 1466 |
+| last180d | 2026-06-21 | 5 | 596 | 20 | 38 | 23 | 1661 |
+| 360d | 2025-12-23 | 5 | 598 | 20 | 65 | 33 | 1662 |
+| last720d | 2024-12-28 | 8 | 779 | 20 | 221 | 80 | 3178 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for d2 lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T07:51:03Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:40:59Z._
