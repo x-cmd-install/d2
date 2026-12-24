@@ -38,22 +38,22 @@ Total: **1,531,043** lines of code across **3735** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 26,291 · **Forks**: 826 · **Open issues**: 1,441 · **Contributors**: 87
+- **Stars**: 26,300 · **Forks**: 829 · **Open issues**: 1,441 · **Contributors**: 87
 
 ## Totals (cumulative)
 
-- **Releases**: 40 · **Merged PRs**: 1688 · **Open PRs**: 19 · **Closed issues**: 1201 · **Open issues**: 240 · **Commits**: 7657
+- **Releases**: 40 · **Merged PRs**: 1688 · **Open PRs**: 20 · **Closed issues**: 1201 · **Open issues**: 240 · **Commits**: 7657
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 4 | 458 | 17 | 20 | 5 | 1179 |
-| last60d | 2026-10-24 | 4 | 507 | 17 | 26 | 8 | 1545 |
-| 90d | 2026-09-24 | 4 | 511 | 17 | 33 | 8 | 1557 |
-| last180d | 2026-06-26 | 6 | 632 | 18 | 47 | 16 | 1752 |
-| 360d | 2025-12-28 | 6 | 634 | 18 | 77 | 26 | 1753 |
-| last720d | 2025-01-02 | 9 | 812 | 18 | 237 | 69 | 3300 |
+| 30d | 2026-11-24 | 4 | 445 | 17 | 20 | 5 | 1179 |
+| last60d | 2026-10-25 | 4 | 507 | 18 | 26 | 8 | 1545 |
+| 90d | 2026-09-25 | 4 | 511 | 18 | 33 | 8 | 1557 |
+| last180d | 2026-06-27 | 6 | 632 | 19 | 47 | 16 | 1752 |
+| 360d | 2025-12-29 | 6 | 634 | 19 | 77 | 26 | 1753 |
+| last720d | 2025-01-03 | 9 | 812 | 19 | 236 | 69 | 3297 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for d2 lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:22:36Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:28:24Z._
