@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 20652347,
       "digest": "sha256:8daa31858e841345798c8b1ab54ef815f07b3f4318f39e764784d23178124001",
-      "download_count": 8600,
+      "download_count": 10264,
       "created_at": "2026-12-19T23:26:29Z",
       "updated_at": "2026-12-19T23:26:31Z",
       "browser_download_url": "https://github.com/d2lang/d2/releases/download/v0.12.0/d2-v0.12.0-linux-amd64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 18524929,
       "digest": "sha256:fe0223eaa34336154766bbf945507cab79abfc91c8ad0f9a94f08fd4ec8d1ef5",
-      "download_count": 1142,
+      "download_count": 1470,
       "created_at": "2026-12-19T23:26:33Z",
       "updated_at": "2026-12-19T23:26:34Z",
       "browser_download_url": "https://github.com/d2lang/d2/releases/download/v0.12.0/d2-v0.12.0-linux-arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 20905812,
       "digest": "sha256:7639ba66af72e630c22c053ad9f04e104179268e895c707dd54f6946114b2663",
-      "download_count": 185,
+      "download_count": 225,
       "created_at": "2026-12-19T23:26:36Z",
       "updated_at": "2026-12-19T23:26:37Z",
       "browser_download_url": "https://github.com/d2lang/d2/releases/download/v0.12.0/d2-v0.12.0-macos-amd64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 19131155,
       "digest": "sha256:fb53ef28bfef32df520e7840fe3ce8f5c1ae65868781ae7ebe3beb681f5d8d4f",
-      "download_count": 674,
+      "download_count": 859,
       "created_at": "2026-12-19T23:26:39Z",
       "updated_at": "2026-12-19T23:26:41Z",
       "browser_download_url": "https://github.com/d2lang/d2/releases/download/v0.12.0/d2-v0.12.0-macos-arm64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 18550784,
       "digest": "sha256:2ca1135ecdc5b0d0d465700ca037b42e7543760b50e7bfa541cc6d96f129649d",
-      "download_count": 281,
+      "download_count": 302,
       "created_at": "2026-12-19T23:26:54Z",
       "updated_at": "2026-12-19T23:26:55Z",
       "browser_download_url": "https://github.com/d2lang/d2/releases/download/v0.12.0/d2-v0.12.0-windows-amd64-user.msi"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 18550784,
       "digest": "sha256:94571e72da653ca7080b8114206d5b75699c764681fc3dc6ba35f41af878b91a",
-      "download_count": 987,
+      "download_count": 1100,
       "created_at": "2026-12-19T23:26:51Z",
       "updated_at": "2026-12-19T23:26:52Z",
       "browser_download_url": "https://github.com/d2lang/d2/releases/download/v0.12.0/d2-v0.12.0-windows-amd64.msi"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 20894881,
       "digest": "sha256:f5c8086108c39c4e7da041974f92e59b7e27ffdfaf1c23fd976fcf28c66fabc6",
-      "download_count": 978,
+      "download_count": 1157,
       "created_at": "2026-12-19T23:26:43Z",
       "updated_at": "2026-12-19T23:26:44Z",
       "browser_download_url": "https://github.com/d2lang/d2/releases/download/v0.12.0/d2-v0.12.0-windows-amd64.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 18619831,
       "digest": "sha256:6ee6ff65f80a44b3b64a55df3a1694d9edb4db5473b111db5d239e7665e465d3",
-      "download_count": 184,
+      "download_count": 221,
       "created_at": "2026-12-19T23:26:46Z",
       "updated_at": "2026-12-19T23:26:47Z",
       "browser_download_url": "https://github.com/d2lang/d2/releases/download/v0.12.0/d2-v0.12.0-windows-arm64.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 28872,
       "digest": "sha256:93d076cc2a50e611a5543f3d4f8e982dbf478a8b64a7eaf954cf309f18c9cfeb",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-12-19T23:26:57Z",
       "updated_at": "2026-12-19T23:26:57Z",
       "browser_download_url": "https://github.com/d2lang/d2/releases/download/v0.12.0/d2.spdx.json"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 16898904,
       "digest": "sha256:3991ba0177e6228eb66f496421e7aca44d754d30675239b73c3f6a8ca17ac18b",
-      "download_count": 20,
+      "download_count": 21,
       "created_at": "2026-12-19T23:27:01Z",
       "updated_at": "2026-12-19T23:27:03Z",
       "browser_download_url": "https://github.com/d2lang/d2/releases/download/v0.12.0/d2_0.12.0_amd64.deb"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 580,
       "digest": "sha256:ff582f0dc102b9cbaae42026bb021328dde748322da18de1f01c3d64eb1783f5",
-      "download_count": 265,
+      "download_count": 309,
       "created_at": "2026-12-19T23:26:49Z",
       "updated_at": "2026-12-19T23:26:49Z",
       "browser_download_url": "https://github.com/d2lang/d2/releases/download/v0.12.0/SHA256SUMS"
