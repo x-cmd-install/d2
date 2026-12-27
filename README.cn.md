@@ -14,15 +14,15 @@ x install d2
 
 ## 代码洞察
 
-合计: **1,541,064** 行代码（覆盖前 5 种语言、共 **3768** 个文件）。
+合计: **1,528,301** 行代码（覆盖前 5 种语言、共 **3727** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Json | 908,436 | 0 | 0 | 1139 |
-| Go | 618,124 | 36,916 | 42,183 | 2541 |
-| JavaScript | 5,118 | 84 | 317 | 30 |
-| Sh | 3,982 | 649 | 450 | 39 |
-| Python | 2,138 | 52 | 309 | 19 |
+| Json | 908,207 | 0 | 0 | 1138 |
+| Go | 605,346 | 35,388 | 41,051 | 2499 |
+| JavaScript | 5,384 | 95 | 320 | 32 |
+| Sh | 3,988 | 654 | 450 | 39 |
+| Python | 2,136 | 52 | 309 | 19 |
 
 ## 源代码
 
@@ -32,48 +32,48 @@ x install d2
 
 ## 发布
 
-- **最新版本**: `v0.12.0` (2026-12-19)
-- **最近提交**: 2026-12-26
+- **最新版本**: `v0.12.1` (2026-12-26)
+- **最近提交**: 2026-12-27
 - **Release 含资产**: 15 个
 
 ## 流行度
 
-- **Star**: 26,309 · **Fork**: 831 · **开放 issue**: 1,443 · **贡献者**: 87
+- **Star**: 26,314 · **Fork**: 831 · **开放 issue**: 1,443 · **贡献者**: 89
 
 ## 累计统计
 
-- **发布数**: 40 · **已合并 PR**: 1723 · **开放 PR**: 21 · **已关闭 issue**: 1203 · **开放 issue**: 240 · **提交数**: 7885
+- **发布数**: 41 · **已合并 PR**: 1745 · **开放 PR**: 5 · **已关闭 issue**: 1211 · **开放 issue**: 232 · **提交数**: 7960
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 4 | 445 | 18 | 21 | 6 | 1372 |
-| last60d | 2026-10-27 | 4 | 541 | 19 | 27 | 8 | 1738 |
-| 90d | 2026-09-27 | 4 | 546 | 19 | 34 | 9 | 1750 |
-| last180d | 2026-06-29 | 6 | 667 | 20 | 48 | 17 | 1945 |
-| 360d | 2025-12-31 | 6 | 669 | 20 | 78 | 27 | 1946 |
-| last720d | 2025-01-05 | 9 | 847 | 20 | 237 | 70 | 3525 |
+| 30d | 2026-11-27 | 5 | 435 | 5 | 22 | 3 | 1064 |
+| last60d | 2026-10-28 | 5 | 563 | 5 | 28 | 6 | 1787 |
+| 90d | 2026-09-28 | 5 | 568 | 5 | 36 | 7 | 1798 |
+| last180d | 2026-06-30 | 7 | 689 | 5 | 50 | 14 | 1994 |
+| 360d | 2026-01-01 | 7 | 691 | 5 | 80 | 25 | 1995 |
+| last720d | 2025-01-06 | 10 | 869 | 5 | 242 | 65 | 3600 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [d2-0.12.0-1.aarch64.rpm](https://github.com/d2lang/d2/releases/download/v0.12.0/d2-0.12.0-1.aarch64.rpm) | 13.9 MiB | `runtime/rpm/aarch64` |
-| [d2-0.12.0-1.x86_64.rpm](https://github.com/d2lang/d2/releases/download/v0.12.0/d2-0.12.0-1.x86_64.rpm) | 16.1 MiB | `runtime/rpm/x86_64` |
-| [d2-v0.12.0-linux-amd64.tar.gz](https://github.com/d2lang/d2/releases/download/v0.12.0/d2-v0.12.0-linux-amd64.tar.gz) | 19.7 MiB | `native/linux/x64` |
-| [d2-v0.12.0-linux-arm64.tar.gz](https://github.com/d2lang/d2/releases/download/v0.12.0/d2-v0.12.0-linux-arm64.tar.gz) | 17.7 MiB | `native/linux/arm64` |
-| [d2-v0.12.0-macos-amd64.tar.gz](https://github.com/d2lang/d2/releases/download/v0.12.0/d2-v0.12.0-macos-amd64.tar.gz) | 19.9 MiB | `native/darwin/x64` |
-| [d2-v0.12.0-macos-arm64.tar.gz](https://github.com/d2lang/d2/releases/download/v0.12.0/d2-v0.12.0-macos-arm64.tar.gz) | 18.2 MiB | `native/darwin/arm64` |
-| [d2-v0.12.0-provenance.sigstore.json](https://github.com/d2lang/d2/releases/download/v0.12.0/d2-v0.12.0-provenance.sigstore.json) | 11.6 KiB | `other` |
-| [d2-v0.12.0-windows-amd64-user.msi](https://github.com/d2lang/d2/releases/download/v0.12.0/d2-v0.12.0-windows-amd64-user.msi) | 17.7 MiB | `native/win/x64` |
-| [d2-v0.12.0-windows-amd64.msi](https://github.com/d2lang/d2/releases/download/v0.12.0/d2-v0.12.0-windows-amd64.msi) | 17.7 MiB | `native/win/x64` |
-| [d2-v0.12.0-windows-amd64.tar.gz](https://github.com/d2lang/d2/releases/download/v0.12.0/d2-v0.12.0-windows-amd64.tar.gz) | 19.9 MiB | `native/win/x64` |
-| [d2-v0.12.0-windows-arm64.tar.gz](https://github.com/d2lang/d2/releases/download/v0.12.0/d2-v0.12.0-windows-arm64.tar.gz) | 17.8 MiB | `native/win/arm64` |
-| [d2.spdx.json](https://github.com/d2lang/d2/releases/download/v0.12.0/d2.spdx.json) | 28.2 KiB | `other` |
-| [d2_0.12.0_amd64.deb](https://github.com/d2lang/d2/releases/download/v0.12.0/d2_0.12.0_amd64.deb) | 16.1 MiB | `runtime/deb/amd64` |
-| [d2_0.12.0_arm64.deb](https://github.com/d2lang/d2/releases/download/v0.12.0/d2_0.12.0_arm64.deb) | 13.9 MiB | `runtime/deb/arm64` |
-| [SHA256SUMS](https://github.com/d2lang/d2/releases/download/v0.12.0/SHA256SUMS) | 580 B | `other` |
+| [d2-0.12.1-1.aarch64.rpm](https://github.com/d2lang/d2/releases/download/v0.12.1/d2-0.12.1-1.aarch64.rpm) | 13.9 MiB | `runtime/rpm/aarch64` |
+| [d2-0.12.1-1.x86_64.rpm](https://github.com/d2lang/d2/releases/download/v0.12.1/d2-0.12.1-1.x86_64.rpm) | 16.1 MiB | `runtime/rpm/x86_64` |
+| [d2-v0.12.1-linux-amd64.tar.gz](https://github.com/d2lang/d2/releases/download/v0.12.1/d2-v0.12.1-linux-amd64.tar.gz) | 19.7 MiB | `native/linux/x64` |
+| [d2-v0.12.1-linux-arm64.tar.gz](https://github.com/d2lang/d2/releases/download/v0.12.1/d2-v0.12.1-linux-arm64.tar.gz) | 17.7 MiB | `native/linux/arm64` |
+| [d2-v0.12.1-macos-amd64.tar.gz](https://github.com/d2lang/d2/releases/download/v0.12.1/d2-v0.12.1-macos-amd64.tar.gz) | 19.9 MiB | `native/darwin/x64` |
+| [d2-v0.12.1-macos-arm64.tar.gz](https://github.com/d2lang/d2/releases/download/v0.12.1/d2-v0.12.1-macos-arm64.tar.gz) | 18.2 MiB | `native/darwin/arm64` |
+| [d2-v0.12.1-provenance.sigstore.json](https://github.com/d2lang/d2/releases/download/v0.12.1/d2-v0.12.1-provenance.sigstore.json) | 11.6 KiB | `other` |
+| [d2-v0.12.1-windows-amd64-user.msi](https://github.com/d2lang/d2/releases/download/v0.12.1/d2-v0.12.1-windows-amd64-user.msi) | 17.7 MiB | `native/win/x64` |
+| [d2-v0.12.1-windows-amd64.msi](https://github.com/d2lang/d2/releases/download/v0.12.1/d2-v0.12.1-windows-amd64.msi) | 17.7 MiB | `native/win/x64` |
+| [d2-v0.12.1-windows-amd64.tar.gz](https://github.com/d2lang/d2/releases/download/v0.12.1/d2-v0.12.1-windows-amd64.tar.gz) | 19.9 MiB | `native/win/x64` |
+| [d2-v0.12.1-windows-arm64.tar.gz](https://github.com/d2lang/d2/releases/download/v0.12.1/d2-v0.12.1-windows-arm64.tar.gz) | 17.8 MiB | `native/win/arm64` |
+| [d2.spdx.json](https://github.com/d2lang/d2/releases/download/v0.12.1/d2.spdx.json) | 28.2 KiB | `other` |
+| [d2_0.12.1_amd64.deb](https://github.com/d2lang/d2/releases/download/v0.12.1/d2_0.12.1_amd64.deb) | 16.1 MiB | `runtime/deb/amd64` |
+| [d2_0.12.1_arm64.deb](https://github.com/d2lang/d2/releases/download/v0.12.1/d2_0.12.1_arm64.deb) | 13.9 MiB | `runtime/deb/arm64` |
+| [SHA256SUMS](https://github.com/d2lang/d2/releases/download/v0.12.1/SHA256SUMS) | 580 B | `other` |
 
 ## 改进这些数据
 
@@ -84,4 +84,4 @@ d2 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261226.yml` · 2026-12-26T06:20:08Z._
+_数据快照: `data/card/261227.yml` · 2026-12-27T06:08:18Z._
