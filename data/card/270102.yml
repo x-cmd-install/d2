@@ -1,0 +1,186 @@
+about:
+  description: "D2 is a modern diagram scripting language that turns text to diagrams."
+  license: MPL-2.0
+  homepage: https://d2lang.com
+  head: dcbda5c
+  archived: false
+  latestVersion: "v0.12.2"
+  latestRelease: "v0.12.2"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T06:50:32Z
+timeline:
+  created: 2022-09-05
+  lastCommit: 2027-01-02
+  lastVersion: 2026-12-31
+  lastRelease: 2026-12-31
+  lastPrerelease: 
+popularity:
+  star: 26336
+  watcher: 79
+  fork: 831
+  release: 42
+  contributor: 89
+  pullRequest: 1938
+  issue: 1450
+language:
+  Go: 22361439
+  JavaScript: 169157
+  Shell: 167481
+  Python: 116866
+  HTML: 27041
+  Roff: 23449
+  TypeScript: 14676
+  PowerShell: 12165
+  D2: 3732
+  Dockerfile: 1831
+  Makefile: 1519
+  CSS: 447
+totalBytes: 22899803
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 4
+    mergedPR: 361
+    openPR: 4
+    closedIssue: 20
+    openIssue: 4
+    commit: 1097
+  last60d:
+    since: 2026-11-03
+    release: 6
+    mergedPR: 583
+    openPR: 4
+    closedIssue: 33
+    openIssue: 7
+    commit: 1820
+  last90d:
+    since: 2026-10-04
+    release: 6
+    mergedPR: 587
+    openPR: 4
+    closedIssue: 39
+    openIssue: 9
+    commit: 1831
+  last180d:
+    since: 2026-07-06
+    release: 8
+    mergedPR: 709
+    openPR: 4
+    closedIssue: 55
+    openIssue: 16
+    commit: 2027
+  last360d:
+    since: 2026-01-07
+    release: 8
+    mergedPR: 711
+    openPR: 4
+    closedIssue: 84
+    openIssue: 27
+    commit: 2028
+  last720d:
+    since: 2025-01-12
+    release: 11
+    mergedPR: 884
+    openPR: 4
+    closedIssue: 242
+    openIssue: 65
+    commit: 3649
+total:
+  release: 42
+  mergedPR: 1765
+  openPR: 4
+  closedIssue: 1218
+  openIssue: 232
+  commit: 8015
+---
+path: /home/runner/.x-repo/github.com/d2lang/d2
+collectedAt: 2027-01-02T06:51:50Z
+loc:
+  Json:
+    code: 908227
+    comments: 0
+    blanks: 0
+    files: 1138
+  Go:
+    code: 609019
+    comments: 35723
+    blanks: 41173
+    files: 2510
+  JavaScript:
+    code: 5425
+    comments: 95
+    blanks: 323
+    files: 32
+  Sh:
+    code: 3994
+    comments: 661
+    blanks: 450
+    files: 39
+  Python:
+    code: 2136
+    comments: 52
+    blanks: 309
+    files: 19
+  Svg:
+    code: 999
+    comments: 9
+    blanks: 6
+    files: 121
+  TypeScript:
+    code: 903
+    comments: 190
+    blanks: 66
+    files: 2
+  Xml:
+    code: 568
+    comments: 0
+    blanks: 0
+    files: 10
+  Html:
+    code: 354
+    comments: 0
+    blanks: 2
+    files: 3
+  PowerShell:
+    code: 261
+    comments: 0
+    blanks: 14
+    files: 2
+  Makefile:
+    code: 65
+    comments: 2
+    blanks: 11
+    files: 3
+  Dockerfile:
+    code: 34
+    comments: 2
+    blanks: 8
+    files: 1
+  RPMSpecfile:
+    code: 34
+    comments: 2
+    blanks: 4
+    files: 1
+  Css:
+    code: 23
+    comments: 1
+    blanks: 0
+    files: 2
+  Markdown:
+    code: 0
+    comments: 5593
+    blanks: 1715
+    files: 79
+  Text:
+    code: 0
+    comments: 2316
+    blanks: 503
+    files: 31
+total:
+  code: 1532553
+  comments: 44654
+  blanks: 44616
+  files: 3993
+---
+
+---

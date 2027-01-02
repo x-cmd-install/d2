@@ -2,15 +2,15 @@ about:
   description: "D2 is a modern diagram scripting language that turns text to diagrams."
   license: MPL-2.0
   homepage: https://d2lang.com
-  head: 7f69b8c
+  head: dcbda5c
   archived: false
   latestVersion: "v0.12.2"
   latestRelease: "v0.12.2"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:19:30Z
+  collectedAt: 2027-01-02T06:50:32Z
 timeline:
   created: 2022-09-05
-  lastCommit: 2026-12-31
+  lastCommit: 2027-01-02
   lastVersion: 2026-12-31
   lastRelease: 2026-12-31
   lastPrerelease: 
@@ -20,10 +20,10 @@ popularity:
   fork: 831
   release: 42
   contributor: 89
-  pullRequest: 1937
-  issue: 1448
+  pullRequest: 1938
+  issue: 1450
 language:
-  Go: 22359333
+  Go: 22361439
   JavaScript: 169157
   Shell: 167481
   Python: 116866
@@ -35,66 +35,66 @@ language:
   Dockerfile: 1831
   Makefile: 1519
   CSS: 447
-totalBytes: 22897697
+totalBytes: 22899803
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 4
-    mergedPR: 366
+    mergedPR: 361
     openPR: 4
-    closedIssue: 23
+    closedIssue: 20
     openIssue: 4
-    commit: 1096
+    commit: 1097
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 6
-    mergedPR: 582
+    mergedPR: 583
     openPR: 4
-    closedIssue: 32
-    openIssue: 6
-    commit: 1819
+    closedIssue: 33
+    openIssue: 7
+    commit: 1820
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 6
-    mergedPR: 586
+    mergedPR: 587
     openPR: 4
     closedIssue: 39
-    openIssue: 8
-    commit: 1830
+    openIssue: 9
+    commit: 1831
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 8
-    mergedPR: 708
+    mergedPR: 709
     openPR: 4
-    closedIssue: 54
-    openIssue: 15
-    commit: 2026
-  last360d:
-    since: 2026-01-06
-    release: 8
-    mergedPR: 710
-    openPR: 4
-    closedIssue: 83
-    openIssue: 26
+    closedIssue: 55
+    openIssue: 16
     commit: 2027
+  last360d:
+    since: 2026-01-07
+    release: 8
+    mergedPR: 711
+    openPR: 4
+    closedIssue: 84
+    openIssue: 27
+    commit: 2028
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 11
-    mergedPR: 886
+    mergedPR: 884
     openPR: 4
     closedIssue: 242
-    openIssue: 64
-    commit: 3647
+    openIssue: 65
+    commit: 3649
 total:
   release: 42
-  mergedPR: 1764
+  mergedPR: 1765
   openPR: 4
-  closedIssue: 1217
-  openIssue: 231
-  commit: 8013
+  closedIssue: 1218
+  openIssue: 232
+  commit: 8015
 ---
 path: /home/runner/.x-repo/github.com/d2lang/d2
-collectedAt: 2027-01-01T07:21:05Z
+collectedAt: 2027-01-02T06:51:50Z
 loc:
   Json:
     code: 908227
@@ -102,9 +102,9 @@ loc:
     blanks: 0
     files: 1138
   Go:
-    code: 608979
-    comments: 35720
-    blanks: 41170
+    code: 609019
+    comments: 35723
+    blanks: 41173
     files: 2510
   JavaScript:
     code: 5425
@@ -168,8 +168,8 @@ loc:
     files: 2
   Markdown:
     code: 0
-    comments: 5592
-    blanks: 1714
+    comments: 5593
+    blanks: 1715
     files: 79
   Text:
     code: 0
@@ -177,11 +177,11 @@ loc:
     blanks: 503
     files: 31
 total:
-  code: 1532513
-  comments: 44650
-  blanks: 44612
+  code: 1532553
+  comments: 44654
+  blanks: 44616
   files: 3993
 ---
 
 ---
-{"id":505368166,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOH8ZG1s4eH05m","tag_name":"v0.12.2","target_commitish":"master","name":"v0.12.2","draft":false,"immutable":true,"prerelease":false,"created_at":"2026-12-31T12:34:46Z","updated_at":"2026-12-31T13:23:59Z","published_at":"2026-12-31T13:23:59Z","assets":[{"id":978096818,"node_id":"RA_kwDOH8ZG1s46TJKy","name":"d2-0.12.2-1.aarch64.rpm","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-rpm","state":"uploaded","size":14574365,"digest":"sha256:1dcab29bc481eff675d2ecb799e3cf4c39e5fae1b5a6473ee16c5390c7e3115f","download_count":6,"created_at":"2026-12-31T13:02:23Z","updated_at":"2026-12-31T13:02:25Z"},{"id":978096479,"node_id":"RA_kwDOH8ZG1s46TJFf","name":"d2-0.12.2-1.x86_64.rpm","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-rpm","state":"uploaded","size":16936469,"digest":"sha256:bafeb3ecc14257f898c4bb227099ffa69500777aac11bbbce09333a2bc327f64","download_count":7,"created_at":"2026-12-31T13:02:18Z","updated_at":"2026-12-31T13:02:21Z"},{"id":978089787,"node_id":"RA_kwDOH8ZG1s46THc7","name":"d2-v0.12.2-linux-amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":20692793,"digest":"sha256:27655339b1e04f793376067a4da81e72fc8b1ac3a215831b1cfb2c0916eff45f","download_count":862,"created_at":"2026-12-31T13:01:01Z","updated_at":"2026-12-31T13:01:03Z"},{"id":978090122,"node_id":"RA_kwDOH8ZG1s46THiK","name":"d2-v0.12.2-linux-arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":18561111,"digest":"sha256:71432777d55db3cfedb28040cb3948ac83d84e15614e02a2579caa89568b814b","download_count":118,"created_at":"2026-12-31T13:01:05Z","updated_at":"2026-12-31T13:01:09Z"},{"id":978090667,"node_id":"RA_kwDOH8ZG1s46THqr","name":"d2-v0.12.2-macos-amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":20947660,"digest":"sha256:9c3ccc99fc4160dcd3cf9e8b983adf048e14a273b3c0636fd34e987aec80e154","download_count":48,"created_at":"2026-12-31T13:01:12Z","updated_at":"2026-12-31T13:01:27Z"},{"id":978091882,"node_id":"RA_kwDOH8ZG1s46TH9q","name":"d2-v0.12.2-macos-arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":19169057,"digest":"sha256:91b40b0e5316b5cad99283795a2c5f8a05de6efaecc177cec244f89f62319591","download_count":57,"created_at":"2026-12-31T13:01:29Z","updated_at":"2026-12-31T13:01:30Z"},{"id":978095576,"node_id":"RA_kwDOH8ZG1s46TI3Y","name":"d2-v0.12.2-provenance.sigstore.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":11998,"digest":"sha256:82e61e91939d2f82cd56256735101827cb90942028d416c22e6f68a7870f1793","download_count":8,"created_at":"2026-12-31T13:02:08Z","updated_at":"2026-12-31T13:02:08Z"},{"id":978094758,"node_id":"RA_kwDOH8ZG1s46TIqm","name":"d2-v0.12.2-windows-amd64-user.msi","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-msi","state":"uploaded","size":18591744,"digest":"sha256:e411d589e2e88998647cf340dc0ef96a729787d935f86cc202d566cf0563d537","download_count":44,"created_at":"2026-12-31T13:02:00Z","updated_at":"2026-12-31T13:02:03Z"},{"id":978094303,"node_id":"RA_kwDOH8ZG1s46TIjf","name":"d2-v0.12.2-windows-amd64.msi","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-msi","state":"uploaded","size":18591744,"digest":"sha256:a6bcf16087278d325e5e8e66b6985739b38548482c08c14126b858402152475e","download_count":111,"created_at":"2026-12-31T13:01:55Z","updated_at":"2026-12-31T13:01:57Z"},{"id":978092147,"node_id":"RA_kwDOH8ZG1s46TIBz","name":"d2-v0.12.2-windows-amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":20939474,"digest":"sha256:9d7111db5d8f8775a38d8d352867704fff616865f2c953fe552bf5b1b6abafe2","download_count":147,"created_at":"2026-12-31T13:01:33Z","updated_at":"2026-12-31T13:01:34Z"},{"id":978092502,"node_id":"RA_kwDOH8ZG1s46TIHW","name":"d2-v0.12.2-windows-arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":18656344,"digest":"sha256:6ee1219eb4bdb79a656e4bb7da582fab574b01f35743cc87f2699e8819c9c6d8","download_count":40,"created_at":"2026-12-31T13:01:36Z","updated_at":"2026-12-31T13:01:50Z"},{"id":978095320,"node_id":"RA_kwDOH8ZG1s46TIzY","name":"d2.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":28870,"digest":"sha256:9533fb2b8b0e1e1d345e654de0e739ef60e13f4172b540d1b787c0c26d594c46","download_count":16,"created_at":"2026-12-31T13:02:05Z","updated_at":"2026-12-31T13:02:06Z"},{"id":978095778,"node_id":"RA_kwDOH8ZG1s46TI6i","name":"d2_0.12.2_amd64.deb","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-debian-package","state":"uploaded","size":16943620,"digest":"sha256:d9dd56a95a89fac48c4d64765be3cda04b0c8d00d0d5a7f9da98070c3830124f","download_count":15,"created_at":"2026-12-31T13:02:11Z","updated_at":"2026-12-31T13:02:12Z"},{"id":978096063,"node_id":"RA_kwDOH8ZG1s46TI-_","name":"d2_0.12.2_arm64.deb","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-debian-package","state":"uploaded","size":14573352,"digest":"sha256:72bdbe0fb63a2ee50e4311b6a9fa63e56c1a2ec59073f8732a243f5212fb196d","download_count":8,"created_at":"2026-12-31T13:02:14Z","updated_at":"2026-12-31T13:02:16Z"},{"id":978094064,"node_id":"RA_kwDOH8ZG1s46TIfw","name":"SHA256SUMS","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":580,"digest":"sha256:7779cdcb5d5fede8fcdf3fccee3ea4030f7539a2d10e23d4eed235671f43f09b","download_count":32,"created_at":"2026-12-31T13:01:52Z","updated_at":"2026-12-31T13:01:53Z"}],"body":"D2 v0.12.2 straightens connections in grids, formats whole directories and helps you prepare diagrams for 1.0. Dagre, ELK and TALA are all still available. Dagre remains the default.\n\n#### Straighter connections in grids\n\nThe same source, rendered with TALA. In v0.12.2 the Workers title moves below the row so the arrow can go straight to macOS.\n\n| v0.12.1 | v0.12.2 |\n| --- | --- |\n| <img src=\"https://d2lang.com/img/releases/0.12.2/before.svg\" width=\"455\" alt=\"A bent arrow enters macOS from the left.\" /> | <img src=\"https://d2lang.com/img/releases/0.12.2/after.svg\" width=\"455\" alt=\"A straight arrow enters macOS from above.\" /> |\n\n[D2 source](https://d2lang.com/bespoke-d2/release-0.12.2-grid.d2.txt) · [Open in Playground](https://play.d2lang.com/?script=cyrNzEnhCs8vyk4tKrZSqOZSUMhJrMwvLbFSSC_KTFGoTs7PKc3NA0oZ1wLlfDLzSiuAdG5isn8wkA7PzEvJLy_mquVyAhmkoGunADVLD6IEAA%3D%3D&layout=tala)\n\n#### Improvements 🧹\n\n- **Recursive formatting.** `d2 fmt diagrams/` formats all `.d2` files under `diagrams/`, skipping hidden entries and symlinks. Use `d2 fmt --check --diff .` to preview changes in the current directory. Thanks @AkshitaJ0904 for the original contribution. [#1526](https://github.com/d2lang/d2/issues/1526)\n- **Large diagrams.** Layers and scenarios can share more styles, shapes and variables before hitting expansion limits. For large, trusted local files, try `d2 validate --large-diagram diagram.d2` and `d2 --large-diagram diagram.d2`. This can use more memory. [#3198](https://github.com/d2lang/d2/issues/3198)\n- **Migration warnings.** Run `d2 validate diagram.d2` to find flat grid keys, Dagre and ELK settings in the source, and deprecated spellings in unused classes and filters that match nothing. Existing diagrams still work. See the [1.0 migration guide](https://d2lang.com/tour/migrating-to-1-0/) for changes that need a manual check.\n- **Dependencies.** Release builds use Go 1.27.5 and update `regexp2` to v2.19.0.\n\n#### Bugfixes ⛑️\n\n- **Connections to grid cells.** TALA can align a grid with the shape connected to one of its cells. An automatic grid title can move below the cells to keep a connection from above straight. [#3598](https://github.com/d2lang/d2/issues/3598)\n- **Grid connections.** Container titles move aside for incoming connections when there’s room. Arrows from one cell to a row of nested shapes can now share a centered branch. [#1995](https://github.com/d2lang/d2/issues/1995)\n- **Nested grids.** TALA removes unnecessary bends after spacing the lines, even when another connection crosses them. A branch can join the first clear stretch of its host. Connections can take an open gap between panels or stay in a gutter inside a shared grid. [#3605](https://github.com/d2lang/d2/issues/3605) [#3604](https://github.com/d2lang/d2/issues/3604)\n- **Grid labels.** A shape with an icon outside it now centers its label by default. [#1495](https://github.com/d2lang/d2/issues/1495)\n- **Sequence legends.** A legend placed with a fixed `near` such as `bottom-center` can use `layout: grid`. Actors on the timeline still cannot use a grid.\n- **Imports.** Shapes and connections imported into a container now link to the correct board. Importing another file preserves existing links and image paths. [#3600](https://github.com/d2lang/d2/issues/3600)\n- **Text diagrams.** Long connection labels leave nearby boxes and other labels intact. [#3523](https://github.com/d2lang/d2/issues/3523)\n- **Board targets.** When a child board has the same name as its parent, an explicit path to the child now renders that child in the CLI, Go and D2.js.\n\n#### API changes\n\n- **Go.** Use `d2ir.OverlayMap` in place of `d2ir.OverlayField` and `d2ir.OverlayEdge`. The deprecated test helpers `d2graph.CompareSerializedGraph`, `CompareSerializedObject` and `CompareSerializedEdge` have been removed. After a serialization round trip, check the properties your test depends on.\n- **WebAssembly.** The deprecated raw `getObjOrder` export has been removed. Go integrations can still use `d2oracle.GetObjOrder`.\n\n#### D2.js 0.5.2\n\n- `@d2lang/d2@0.5.2` bundles D2 v0.12.2. It includes the grid, board selection, import and compiler fixes above. Existing `layout: \"dagre\"`, `layout: \"elk\"` and `layout: \"tala\"` options still work.\n\n- sent from alixander's Codex\n","reactions":{"total_count":9,"+1":1,"-1":0,"laugh":0,"hooray":1,"confused":0,"heart":4,"rocket":3,"eyes":0},"mentions_count":1}
+{"id":505368166,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOH8ZG1s4eH05m","tag_name":"v0.12.2","target_commitish":"master","name":"v0.12.2","draft":false,"immutable":true,"prerelease":false,"created_at":"2026-12-31T12:34:46Z","updated_at":"2026-12-31T13:23:59Z","published_at":"2026-12-31T13:23:59Z","assets":[{"id":978096818,"node_id":"RA_kwDOH8ZG1s46TJKy","name":"d2-0.12.2-1.aarch64.rpm","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-rpm","state":"uploaded","size":14574365,"digest":"sha256:1dcab29bc481eff675d2ecb799e3cf4c39e5fae1b5a6473ee16c5390c7e3115f","download_count":8,"created_at":"2026-12-31T13:02:23Z","updated_at":"2026-12-31T13:02:25Z"},{"id":978096479,"node_id":"RA_kwDOH8ZG1s46TJFf","name":"d2-0.12.2-1.x86_64.rpm","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-rpm","state":"uploaded","size":16936469,"digest":"sha256:bafeb3ecc14257f898c4bb227099ffa69500777aac11bbbce09333a2bc327f64","download_count":9,"created_at":"2026-12-31T13:02:18Z","updated_at":"2026-12-31T13:02:21Z"},{"id":978089787,"node_id":"RA_kwDOH8ZG1s46THc7","name":"d2-v0.12.2-linux-amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":20692793,"digest":"sha256:27655339b1e04f793376067a4da81e72fc8b1ac3a215831b1cfb2c0916eff45f","download_count":1982,"created_at":"2026-12-31T13:01:01Z","updated_at":"2026-12-31T13:01:03Z"},{"id":978090122,"node_id":"RA_kwDOH8ZG1s46THiK","name":"d2-v0.12.2-linux-arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":18561111,"digest":"sha256:71432777d55db3cfedb28040cb3948ac83d84e15614e02a2579caa89568b814b","download_count":291,"created_at":"2026-12-31T13:01:05Z","updated_at":"2026-12-31T13:01:09Z"},{"id":978090667,"node_id":"RA_kwDOH8ZG1s46THqr","name":"d2-v0.12.2-macos-amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":20947660,"digest":"sha256:9c3ccc99fc4160dcd3cf9e8b983adf048e14a273b3c0636fd34e987aec80e154","download_count":93,"created_at":"2026-12-31T13:01:12Z","updated_at":"2026-12-31T13:01:27Z"},{"id":978091882,"node_id":"RA_kwDOH8ZG1s46TH9q","name":"d2-v0.12.2-macos-arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":19169057,"digest":"sha256:91b40b0e5316b5cad99283795a2c5f8a05de6efaecc177cec244f89f62319591","download_count":304,"created_at":"2026-12-31T13:01:29Z","updated_at":"2026-12-31T13:01:30Z"},{"id":978095576,"node_id":"RA_kwDOH8ZG1s46TI3Y","name":"d2-v0.12.2-provenance.sigstore.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":11998,"digest":"sha256:82e61e91939d2f82cd56256735101827cb90942028d416c22e6f68a7870f1793","download_count":10,"created_at":"2026-12-31T13:02:08Z","updated_at":"2026-12-31T13:02:08Z"},{"id":978094758,"node_id":"RA_kwDOH8ZG1s46TIqm","name":"d2-v0.12.2-windows-amd64-user.msi","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-msi","state":"uploaded","size":18591744,"digest":"sha256:e411d589e2e88998647cf340dc0ef96a729787d935f86cc202d566cf0563d537","download_count":120,"created_at":"2026-12-31T13:02:00Z","updated_at":"2026-12-31T13:02:03Z"},{"id":978094303,"node_id":"RA_kwDOH8ZG1s46TIjf","name":"d2-v0.12.2-windows-amd64.msi","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-msi","state":"uploaded","size":18591744,"digest":"sha256:a6bcf16087278d325e5e8e66b6985739b38548482c08c14126b858402152475e","download_count":434,"created_at":"2026-12-31T13:01:55Z","updated_at":"2026-12-31T13:01:57Z"},{"id":978092147,"node_id":"RA_kwDOH8ZG1s46TIBz","name":"d2-v0.12.2-windows-amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":20939474,"digest":"sha256:9d7111db5d8f8775a38d8d352867704fff616865f2c953fe552bf5b1b6abafe2","download_count":307,"created_at":"2026-12-31T13:01:33Z","updated_at":"2026-12-31T13:01:34Z"},{"id":978092502,"node_id":"RA_kwDOH8ZG1s46TIHW","name":"d2-v0.12.2-windows-arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":18656344,"digest":"sha256:6ee1219eb4bdb79a656e4bb7da582fab574b01f35743cc87f2699e8819c9c6d8","download_count":74,"created_at":"2026-12-31T13:01:36Z","updated_at":"2026-12-31T13:01:50Z"},{"id":978095320,"node_id":"RA_kwDOH8ZG1s46TIzY","name":"d2.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":28870,"digest":"sha256:9533fb2b8b0e1e1d345e654de0e739ef60e13f4172b540d1b787c0c26d594c46","download_count":18,"created_at":"2026-12-31T13:02:05Z","updated_at":"2026-12-31T13:02:06Z"},{"id":978095778,"node_id":"RA_kwDOH8ZG1s46TI6i","name":"d2_0.12.2_amd64.deb","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-debian-package","state":"uploaded","size":16943620,"digest":"sha256:d9dd56a95a89fac48c4d64765be3cda04b0c8d00d0d5a7f9da98070c3830124f","download_count":30,"created_at":"2026-12-31T13:02:11Z","updated_at":"2026-12-31T13:02:12Z"},{"id":978096063,"node_id":"RA_kwDOH8ZG1s46TI-_","name":"d2_0.12.2_arm64.deb","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-debian-package","state":"uploaded","size":14573352,"digest":"sha256:72bdbe0fb63a2ee50e4311b6a9fa63e56c1a2ec59073f8732a243f5212fb196d","download_count":13,"created_at":"2026-12-31T13:02:14Z","updated_at":"2026-12-31T13:02:16Z"},{"id":978094064,"node_id":"RA_kwDOH8ZG1s46TIfw","name":"SHA256SUMS","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":580,"digest":"sha256:7779cdcb5d5fede8fcdf3fccee3ea4030f7539a2d10e23d4eed235671f43f09b","download_count":71,"created_at":"2026-12-31T13:01:52Z","updated_at":"2026-12-31T13:01:53Z"}],"body":"D2 v0.12.2 straightens connections in grids, formats whole directories and helps you prepare diagrams for 1.0. Dagre, ELK and TALA are all still available. Dagre remains the default.\n\n#### Straighter connections in grids\n\nThe same source, rendered with TALA. In v0.12.2 the Workers title moves below the row so the arrow can go straight to macOS.\n\n| v0.12.1 | v0.12.2 |\n| --- | --- |\n| <img src=\"https://d2lang.com/img/releases/0.12.2/before.svg\" width=\"455\" alt=\"A bent arrow enters macOS from the left.\" /> | <img src=\"https://d2lang.com/img/releases/0.12.2/after.svg\" width=\"455\" alt=\"A straight arrow enters macOS from above.\" /> |\n\n[D2 source](https://d2lang.com/bespoke-d2/release-0.12.2-grid.d2.txt) · [Open in Playground](https://play.d2lang.com/?script=cyrNzEnhCs8vyk4tKrZSqOZSUMhJrMwvLbFSSC_KTFGoTs7PKc3NA0oZ1wLlfDLzSiuAdG5isn8wkA7PzEvJLy_mquVyAhmkoGunADVLD6IEAA%3D%3D&layout=tala)\n\n#### Improvements 🧹\n\n- **Recursive formatting.** `d2 fmt diagrams/` formats all `.d2` files under `diagrams/`, skipping hidden entries and symlinks. Use `d2 fmt --check --diff .` to preview changes in the current directory. Thanks @AkshitaJ0904 for the original contribution. [#1526](https://github.com/d2lang/d2/issues/1526)\n- **Large diagrams.** Layers and scenarios can share more styles, shapes and variables before hitting expansion limits. For large, trusted local files, try `d2 validate --large-diagram diagram.d2` and `d2 --large-diagram diagram.d2`. This can use more memory. [#3198](https://github.com/d2lang/d2/issues/3198)\n- **Migration warnings.** Run `d2 validate diagram.d2` to find flat grid keys, Dagre and ELK settings in the source, and deprecated spellings in unused classes and filters that match nothing. Existing diagrams still work. See the [1.0 migration guide](https://d2lang.com/tour/migrating-to-1-0/) for changes that need a manual check.\n- **Dependencies.** Release builds use Go 1.27.5 and update `regexp2` to v2.19.0.\n\n#### Bugfixes ⛑️\n\n- **Connections to grid cells.** TALA can align a grid with the shape connected to one of its cells. An automatic grid title can move below the cells to keep a connection from above straight. [#3598](https://github.com/d2lang/d2/issues/3598)\n- **Grid connections.** Container titles move aside for incoming connections when there’s room. Arrows from one cell to a row of nested shapes can now share a centered branch. [#1995](https://github.com/d2lang/d2/issues/1995)\n- **Nested grids.** TALA removes unnecessary bends after spacing the lines, even when another connection crosses them. A branch can join the first clear stretch of its host. Connections can take an open gap between panels or stay in a gutter inside a shared grid. [#3605](https://github.com/d2lang/d2/issues/3605) [#3604](https://github.com/d2lang/d2/issues/3604)\n- **Grid labels.** A shape with an icon outside it now centers its label by default. [#1495](https://github.com/d2lang/d2/issues/1495)\n- **Sequence legends.** A legend placed with a fixed `near` such as `bottom-center` can use `layout: grid`. Actors on the timeline still cannot use a grid.\n- **Imports.** Shapes and connections imported into a container now link to the correct board. Importing another file preserves existing links and image paths. [#3600](https://github.com/d2lang/d2/issues/3600)\n- **Text diagrams.** Long connection labels leave nearby boxes and other labels intact. [#3523](https://github.com/d2lang/d2/issues/3523)\n- **Board targets.** When a child board has the same name as its parent, an explicit path to the child now renders that child in the CLI, Go and D2.js.\n\n#### API changes\n\n- **Go.** Use `d2ir.OverlayMap` in place of `d2ir.OverlayField` and `d2ir.OverlayEdge`. The deprecated test helpers `d2graph.CompareSerializedGraph`, `CompareSerializedObject` and `CompareSerializedEdge` have been removed. After a serialization round trip, check the properties your test depends on.\n- **WebAssembly.** The deprecated raw `getObjOrder` export has been removed. Go integrations can still use `d2oracle.GetObjOrder`.\n\n#### D2.js 0.5.2\n\n- `@d2lang/d2@0.5.2` bundles D2 v0.12.2. It includes the grid, board selection, import and compiler fixes above. Existing `layout: \"dagre\"`, `layout: \"elk\"` and `layout: \"tala\"` options still work.\n\n- sent from alixander's Codex\n","reactions":{"total_count":11,"+1":2,"-1":0,"laugh":0,"hooray":1,"confused":0,"heart":5,"rocket":3,"eyes":0},"mentions_count":1}
